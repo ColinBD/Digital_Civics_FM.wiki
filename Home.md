@@ -3,18 +3,18 @@
 pages to include:
 -About the project
 -About the repository
--- environment (python running on raspberry Pi 3's)
--- folder for radioPi
---- purpose
--- folder for serverPi
---- purpose
+*environment (python running on raspberry Pi 3's)
+*folder for radioPi
++purpose
+* folder for serverPi
++ purpose
 -Using the radioPi code
--- configuration
---- dependencies
--- selector knob
--- play button
--- stop button
--- eject button
+* configuration
++ dependencies
+* selector knob
+* play button
+* stop button
+* eject button
 -Using the serverPi code
 -- configuration
 --- set-up and dependencies
