@@ -1,6 +1,6 @@
-###**Hardware Required**
+# Hardware Required
 
-# for serverPi
+## for serverPi
 
 * Raspberry Pi 3 Model B +
 * Keyboard and Mouse (for input)
@@ -9,7 +9,7 @@
 * SD card (8GB or bigger)
 * Makibes 7" 1024x600 resolution HDMI screen
 
-# for radioPi
+## for radioPi
 
 * Raspberry Pi 3 Model B +
 * Keyboard and Mouse (for input)
