@@ -4,9 +4,18 @@ This code should be placed onto the Pi housed with the radio. Its job is to look
 
 ![](https://github.com/ColinBD/Digital_Civics_FM/blob/master/pics/displayPanel2.jpg)
 
-* configuration
- * dependencies
-* selector knob
-* play button
-* stop button
-* eject button
+## configuration and dependencies
+
+# physicalInputs.py
+
+## selector knob
+
+![](https://github.com/ColinBD/Digital_Civics_FM/blob/master/pics/backOfPot.jpg)
+
+## buttons
+
+![](https://github.com/ColinBD/Digital_Civics_FM/blob/master/pics/internals2.jpg)
+
+- play
+- stop
+- eject
