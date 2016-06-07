@@ -4,7 +4,7 @@ Welcome to the Digital Civics FM wiki
 
 ## What is Digital Civics FM?
 
-![](pics/radio1.jpg)
+![](/pics/radio1.jpg)
 
 Digital Civics FM is a group project undertaken by Colin, Stuart and Helen in partial fulfilment of their Technologies for Digital Civics Module at Newcastle University. 
 
