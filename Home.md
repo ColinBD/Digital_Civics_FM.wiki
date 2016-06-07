@@ -20,4 +20,8 @@ The radio also features three buttons:
 - play: start playing a selected audio stream
 - stop: stop audio playing
 - eject: toggles the screen in or out
+
+### Repository organisation
+
+The project uses two raspberry Pi 3 computers and as such this code repository is organised into two folders: One folder contains the code that should run on the pi housed within the radio, whilst the other folder contains code that should run on the Pi that acts as a server.
      
