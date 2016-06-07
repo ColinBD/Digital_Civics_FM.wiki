@@ -10,4 +10,4 @@ The majority of the code is written in python, however some php code is used.
 
 # Folders
 
-As two Raspberry Pi computers are used for this project it was considered logical that the repository should be organised into two folders, with each containing the .
+As two Raspberry Pi computers are used for this project it was considered logical that the repository should be organised into two folders, with one containing the code for the serverPi and one for radioPi.
