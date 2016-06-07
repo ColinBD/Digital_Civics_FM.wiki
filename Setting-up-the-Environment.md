@@ -139,7 +139,3 @@ We can now restart the RadioPi:
 
 	sudo reboot
 Upon reaching the desktop, the RadioPi should now display a web browser in full screen mode with the images dragged from the ServerPi (assuming they have been synced at least once). 
-
-# Folders
-
-As two Raspberry Pi computers are used for this project it was considered logical that the repository should be organised into two folders, with one containing the code for the serverPi and one for radioPi.
