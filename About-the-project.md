@@ -1,3 +1,3 @@
-Project info to go here
+The project originated from a workshop with hour older people from the Newcastle area. We wanted to explore their relationship with the university. A key finding was that they wanted the university's digital communications to be made accessible to themselves and other older people who may not have high levels of I.T. literacy, and therefore may struggle to receive the universities digital communications.
 
-- Purpose etc.
+Digital Civics FM is our response to this workshop finding. It aims to allow people with low levels of I.T. literacy to easily access the University's digital communications through social media, and also access social media data relating to a research area that is of particular interest to the user (we chose breast feeding for the demonstration, but this can be easily changed - see forServerPi section for details of how to do this).
