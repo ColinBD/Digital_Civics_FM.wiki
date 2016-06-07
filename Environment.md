@@ -140,23 +140,6 @@ We can now restart the RadioPi:
 	sudo reboot
 Upon reaching the desktop, the RadioPi should now display a web browser in full screen mode with the images dragged from the ServerPi (assuming they have been synced at least once). 
 
-# Hardware Required for serverPi
-
-Raspberry Pi 3 Model B +
-Keyboard and Mouse (for input)
-Monitor (for visual output - see what you are doing)
-2 x Micro USB (5 Volts) to power Pi and 7" screen
-SD card (8GB or bigger)
-Makibes 7" 1024x600 resolution HDMI screen
-for radioPi
-
-# Hardware required for radioPi
-Raspberry Pi 3 Model B +
-Keyboard and Mouse (for input)
-Monitor (for visual output - see what you are doing)
-Micro USB (5 Volts) to power Pi
-SD card (8GB or bigger)
-
 # Folders
 
 As two Raspberry Pi computers are used for this project it was considered logical that the repository should be organised into two folders, with one containing the code for the serverPi and one for radioPi.
