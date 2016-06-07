@@ -1,4 +1,4 @@
-![lake](https://flic.kr/p/dGg4o1)# Digital Civics FM Wiki
+![lake](https://www.flickr.com/photos/68185936@N04/8331879104/)# Digital Civics FM Wiki
 
 Welcome to the Digital Civics FM wiki 
 
