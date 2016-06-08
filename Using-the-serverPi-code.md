@@ -6,6 +6,20 @@ ServerPi code info to go here
 - choosing a special interest topic
 - choosing a new twitter stream to follow
 
+# Set-up
+
+Central to the tasks performed by this Pi is the CRON file. This was modified to run a set of scripts at regular intervals (every 10 minutes). These scripts scrape social media, produce audio and image files, and send these files to RadioPi so the user always has the most up-to-date social media to hear and see. To edit the CRON file type the following into the command line:
+
+    crontab -e
+
+This CRON file scrapes twitter by running the scrapeTwitter.py and scrapeSpecialInterest.py scripts every 10 minutes.
+- scrapeTwitter.py calls a file twythonTool.py which collects tweets featuring the account @uniofnewcastle
+- scrapeSpecialInterest.py calls a file called twythonSpecialInterestTool.py which collects tweets featuring the hashtag #breastfeeding. 
+- Before the text is returned it is parsed to clean it up for the text to speech conversion process that follows. For example urls are removed, hashtag symbols are replaced with the words 'hash tag' etc.
+- The text is written into XML files.
+
+scrapeTwitter.py and scrapeSpecialInterest.py then call the text to speech conversion script txt2wav.py. This takes the XML file and outputs and audio file of the same name. This process relies on the CereProc Python library which was used under an academic license. For more information on CereProc visit https://www.cereproc.com/en/products/academic
+
 ##**Instagram Folder**
 
 This folder contains following.
